@@ -1,0 +1,8 @@
+python-telegram-bot==21.6
+requests
+beautifulsoup4
+openai
+pypdf
+pystray
+pillow
+psutil

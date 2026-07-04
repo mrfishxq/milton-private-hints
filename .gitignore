@@ -1,0 +1,89 @@
+# Environment and local configuration
+.env
+*.env
+!.env.example
+config.local.py
+*.local
+
+# Secrets and keys
+*.ppk
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.p12
+*.pfx
+*.crt
+*.csr
+
+# Databases and private state
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-journal
+bot_database.db
+bot_users.db
+hints_bot.db
+client_config.json
+private_hint.dat
+activation*.json
+device*.json
+
+# Logs
+logs/
+log/
+*.log
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Build artifacts and generated installers
+build/
+build_*/
+dist/
+dist_*/
+*.spec.bak
+*.exe
+*.msi
+*.pkg
+*.pyz
+*.toc
+base_library.zip
+
+# Download/upload storage
+downloads/
+*/downloads/
+
+# Private hints and generated private assets
+private_hints_files/
+*/private_hints_files/
+hints_backup.json
+*/hints_backup.json
+f1_help_overlay*.png
+*private_hint*
+*private-hint*
+cover-*.png
+C_Windows_Fonts_*.png
+assets/private_demo_preview.png
+*/assets/private_demo_preview.png
+
+# AI/private knowledge sources and local media dumps
+ai_knowledge_sources/
+*/ai_knowledge_sources/
+output/
+tmp_video_frames/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
